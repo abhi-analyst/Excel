@@ -15,5 +15,4 @@ Interactive Excel dashboard for analyzing sales and profit performance.
 - Quantity Sold
 - Monthly Trends
 
-## Author
-T.G. Abhishek
+
